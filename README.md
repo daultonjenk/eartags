@@ -1,8 +1,8 @@
 # Animal Tags
 
 A [Vintage Story](https://www.vintagestory.at/) mod for telling your livestock apart. Clip a coloured
-leather tag to an animal's ear and you'll always know which sheep is your best breeder. Or use a metal
-tag, which also stops players from hurting the animal wearing it.
+leather tag to an animal's ear and you'll always know which sheep is which. Use a metal
+tag to also stop players from hurting the animal wearing it.
 
 ![A goat wearing a purple tag on one ear and a green tag on the other](docs/images/tagged-goat.webp)
 
