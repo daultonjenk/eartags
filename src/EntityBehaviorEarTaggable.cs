@@ -175,6 +175,43 @@ namespace EarTags
         }
 
 
+        // Growing up replaces the animal: the game expires the young one and spawns an adult in the same
+        // spot, copying across none of our data. The young one is still there while the adult spawns, so
+        // the adult takes its tags over here. In vanilla only chicken poults are both taggable and growing.
+        public override void OnEntitySpawn()
+        {
+            base.OnEntitySpawn();
+
+            if (entity.World.Side != EnumAppSide.Server) return;
+
+            // The growth code always sets this before spawning the adult, so other spawns can skip the search.
+            if (!entity.WatchedAttributes.HasAttribute("birthTotalDays")) return;
+
+            Entity young = entity.World.GetNearestEntity(entity.Pos.XYZ, 0.1f, 0.1f, IsOutgrownWithTags);
+            EntityBehaviorEarTaggable from = young?.GetBehavior<EntityBehaviorEarTaggable>();
+            if (from == null) return;
+
+            foreach (string side in EarTagsModSystem.Sides)
+            {
+                string material = from.GetTag(side);
+                if (material == null) continue;
+
+                SetTag(side, from.GetTagKind(side), material);
+                from.SetTag(side, null, null);
+            }
+        }
+
+
+        private static bool IsOutgrownWithTags(Entity other)
+        {
+            if (other.Alive || other.DespawnReason?.Reason != EnumDespawnReason.Expire) return false;
+
+            EntityBehaviorEarTaggable beh = other.GetBehavior<EntityBehaviorEarTaggable>();
+            return beh != null
+                && (beh.GetTag(EarTagsModSystem.SideLeft) != null || beh.GetTag(EarTagsModSystem.SideRight) != null);
+        }
+
+
         public override void OnEntityDeath(DamageSource damageSource)
         {
             base.OnEntityDeath(damageSource);
