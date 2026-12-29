@@ -23,7 +23,7 @@
 				"ingui": "eartags:setting-require-chisel-name",
 				"weight": 2,
 				"comment": "eartags:setting-require-chisel-comment",
-				"default": false
+				"default": true
 			},
 			"TAG_MESSAGES": {
 				"name": "eartags-tag-messages",

@@ -11,6 +11,10 @@ using Vintagestory.API.Server;
 
 namespace EarTags
 {
+    /// <summary>
+    /// Stores, draws and removes the tags on one animal, and shields it from players while it wears a
+    /// metal one. Tags live in WatchedAttributes, so they sync to clients and persist with the entity.
+    /// </summary>
     public class EntityBehaviorEarTaggable : EntityBehavior
     {
         // Semicolon-delimited set of species/texture pairs already warned about. A HashSet would read
@@ -92,6 +96,7 @@ namespace EarTags
         }
 
 
+        /// <summary>Sets the tag on one side, or clears it if material is null.</summary>
         public void SetTag(string side, string kind, string material)
         {
             ITreeAttribute tree = entity.WatchedAttributes.GetOrAddTreeAttribute(EarTagsModSystem.AttrTree);
@@ -128,6 +133,7 @@ namespace EarTags
         }
 
 
+        /// <summary>The side the next tag goes on, or null if there is no room for it.</summary>
         public string NextFreeSide(bool preferRight)
         {
             if (preferRight) return GetTag(EarTagsModSystem.SideRight) == null ? EarTagsModSystem.SideRight : null;
@@ -153,6 +159,8 @@ namespace EarTags
         }
 
 
+        // Only works because the patches insert this behaviour at /server/behaviors/0. Damage is passed
+        // down the behaviour list by ref, so it has to be zeroed before the health behaviour sees it.
         public override void OnEntityReceiveDamage(DamageSource damageSource, ref float damage)
         {
             base.OnEntityReceiveDamage(damageSource, ref damage);
@@ -183,7 +191,7 @@ namespace EarTags
 
                 Item item = entity.World.GetItem(new AssetLocation("eartags:" + kind + "-" + material));
                 if (item != null)
-                    entity.World.SpawnItemEntity(new ItemStack(item), entity.SidedPos.XYZ.Add(0, 0.5, 0));
+                    entity.World.SpawnItemEntity(new ItemStack(item), entity.Pos.XYZ.Add(0, 0.5, 0));
             }
         }
 
@@ -233,7 +241,7 @@ namespace EarTags
                 }
 
                 string kind = GetTagKind(side);
-                AssetLocation shapeLocation = new AssetLocation(anchors.ShapeFor(kind));
+                AssetLocation shapeLocation = new AssetLocation(anchors.ShapeFor(kind, material));
 
                 Shape tagShape = LoadTagShape(shapeLocation);
                 if (tagShape?.Elements == null || tagShape.Elements.Length == 0) return;
@@ -245,6 +253,8 @@ namespace EarTags
 
                 SetShapeTexture(tagShape, "tag", EarTagsModSystem.MaterialTexture(kind, material));
 
+                // StepParentShape prepends this to the shape's texture code, giving e.g. "eartagredtag".
+                // The keys in patches/*-eartag-textures.json have to match that exactly.
                 string prefix = kind + material;
 
                 entityShape.StepParentShape(
@@ -380,6 +390,8 @@ namespace EarTags
         {
             base.OnInteract(byEntity, itemslot, hitPosition, mode, ref handled);
 
+            // Stop a melee hit before it starts, so there is no slap sound, blood or weapon wear either.
+            // Arrows and other indirect damage never come through here; OnEntityReceiveDamage has those.
             if (mode == EnumInteractMode.Attack
                 && byEntity is EntityPlayer
                 && (system == null || system.MetalTagProtects)
@@ -414,10 +426,10 @@ namespace EarTags
                 ItemStack stack = new ItemStack(item);
                 bool given = plr != null && plr.InventoryManager.TryGiveItemstack(stack);
 
-                if (!given) entity.World.SpawnItemEntity(stack, entity.SidedPos.XYZ.Add(0, 0.5, 0));
+                if (!given) entity.World.SpawnItemEntity(stack, entity.Pos.XYZ.Add(0, 0.5, 0));
             }
 
-            entity.World.PlaySoundAt(new AssetLocation("game:sounds/block/leather"), entity, null, true, 16);
+            entity.World.PlaySoundAt(EarTagsModSystem.TagSound(kind), entity, null, true, 16);
 
             if (system != null && system.TagMessages)
             {

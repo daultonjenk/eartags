@@ -1,5 +1,5 @@
 {
 	"metalTagProtectsAnimals": true,
-	"requireChiselForEarTags": false,
+	"requireChiselForEarTags": true,
 	"tagMessages": false
 }

@@ -12,12 +12,12 @@
 			"to": [ 0.4, 2.0, 1.2 ],
 			"rotationOrigin": [ 0.2, 1.35, 0.6 ],
 			"faces": {
-				"north": { "texture": "#tag", "uv": [ 7, 7, 9, 9 ], "enabled": false },
-				"east":  { "texture": "#tag", "uv": [ 7, 7, 9, 9 ], "enabled": false },
-				"south": { "texture": "#tag", "uv": [ 7, 7, 9, 9 ], "enabled": false },
-				"west":  { "texture": "#tag", "uv": [ 7, 7, 9, 9 ], "enabled": false },
-				"up":    { "texture": "#tag", "uv": [ 7, 7, 9, 9 ], "enabled": false },
-				"down":  { "texture": "#tag", "uv": [ 7, 7, 9, 9 ], "enabled": false }
+				"north": { "reflectiveMode": 2, "texture": "#tag", "uv": [ 7, 7, 9, 9 ], "enabled": false },
+				"east":  { "reflectiveMode": 2, "texture": "#tag", "uv": [ 7, 7, 9, 9 ], "enabled": false },
+				"south": { "reflectiveMode": 2, "texture": "#tag", "uv": [ 7, 7, 9, 9 ], "enabled": false },
+				"west":  { "reflectiveMode": 2, "texture": "#tag", "uv": [ 7, 7, 9, 9 ], "enabled": false },
+				"up":    { "reflectiveMode": 2, "texture": "#tag", "uv": [ 7, 7, 9, 9 ], "enabled": false },
+				"down":  { "reflectiveMode": 2, "texture": "#tag", "uv": [ 7, 7, 9, 9 ], "enabled": false }
 			},
 			"children": [
 				{
@@ -26,12 +26,12 @@
 					"to": [ 0.32, 1.15, 1.0 ],
 					"rotationOrigin": [ 0.2, 1.15, 0.6 ],
 					"faces": {
-						"north": { "texture": "#tag", "uv": [ 7, 7, 9, 9 ] },
-						"east":  { "texture": "#tag", "uv": [ 7, 7, 9, 9 ] },
-						"south": { "texture": "#tag", "uv": [ 7, 7, 9, 9 ] },
-						"west":  { "texture": "#tag", "uv": [ 7, 7, 9, 9 ] },
-						"up":    { "texture": "#tag", "uv": [ 7, 7, 9, 9 ] },
-						"down":  { "texture": "#tag", "uv": [ 7, 7, 9, 9 ] }
+						"north": { "reflectiveMode": 2, "texture": "#tag", "uv": [ 7, 7, 7.6, 9.25 ] },
+						"east":  { "reflectiveMode": 2, "texture": "#tag", "uv": [ 7, 7, 9, 9.25 ] },
+						"south": { "reflectiveMode": 2, "texture": "#tag", "uv": [ 7, 7, 7.6, 9.25 ] },
+						"west":  { "reflectiveMode": 2, "texture": "#tag", "uv": [ 7, 7, 9, 9.25 ] },
+						"up":    { "reflectiveMode": 2, "texture": "#tag", "uv": [ 7, 7, 7.6, 9 ] },
+						"down":  { "reflectiveMode": 2, "texture": "#tag", "uv": [ 7, 7, 7.6, 9 ] }
 					}
 				}
 			]

@@ -9,6 +9,8 @@
 			"placeRemoveSound": "game:sounds/block/ingot",
 			"stackingModelByType": {
 				"*-gold": "eartags:block/eartagpile-shiny",
+				"*-electrum": "eartags:block/eartagpile-shiny",
+				"*-silver": "eartags:block/eartagpile-shiny",
 				"*": "eartags:block/eartagpile-metal"
 			},
 			"stackingTextures": {
@@ -25,7 +27,12 @@
 	"variantgroups": [
 		{ "code": "metal", "states": ["bismuth", "bismuthbronze", "blackbronze", "brass", "copper", "cupronickel", "electrum", "gold", "iron", "lead", "meteoriciron", "molybdochalkos", "nickel", "silver", "steel", "tin", "tinbronze", "zinc"] }
 	],
-	"shape": { "base": "eartags:item/eartag" },
+	"shapeByType": {
+		"*-gold": { "base": "eartags:item/eartag-shiny" },
+		"*-electrum": { "base": "eartags:item/eartag-shiny" },
+		"*-silver": { "base": "eartags:item/eartag-shiny" },
+		"*": { "base": "eartags:item/eartag-metal" }
+	},
 	"textures": {
 		"tag": { "base": "game:block/metal/ingot/{metal}" }
 	},

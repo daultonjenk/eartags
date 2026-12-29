@@ -21,17 +21,18 @@ Built for Vintage Story 1.22.
 
 ## Using it
 
-Craft a tag, hold it, and right-click an animal to clip it to a bare ear.
+Craft a tag, hold it with a chisel in your off hand, and right-click an animal to clip it to a bare
+ear.
 
 - **Right-click** — clip to the first free ear
 - **Sneak + right-click** — clip specifically to the right ear
 - **Sneak + right-click with an empty hand** — remove a tag and get it back
 
-Set `requireChiselForEarTags: true` in `ModConfig/eartags.json` and tagging an **ear** needs a chisel
-in the off hand — you're punching a hole through cartilage, after all. A bird's leg band clips shut
-and needs nothing. The chisel loses no durability, the animal takes no damage and doesn't take
-offence: it's a tool requirement, not a new way to hurt something. Off by default, since it changes
-how an established world plays.
+Tagging an **ear** needs a chisel in the off hand — you're punching a hole through cartilage, after
+all. A bird's leg band clips shut and needs nothing. The chisel loses no durability, the animal takes
+no damage and doesn't take offence: it's a tool requirement, not a new way to hurt something. To drop the requirement, set
+`requireChiselForEarTags` to `false` in `assets/eartags/config/settings.json`, or via ConfigLib
+in-game.
 
 Vanilla won't let a chisel into the off hand at all, so the mod patches the Offhand storage flag
 onto it (`257` = General + Offhand, the same as a shield). That patch is **unconditional** — a JSON
@@ -85,9 +86,9 @@ tree.SetString("tamed", "wild");   // or "taming", or "tame"
 entity.WatchedAttributes.MarkPathDirty("animalstatus");
 ```
 
-That's the whole integration. Animal Tags renders `○`, `◐` or `♥` from it and needs to know nothing
-about your mod. An unrecognised value renders nothing rather than dumping a raw string into a row
-of icons.
+That's the whole integration. Animal Tags renders the matching word from it and needs to know nothing
+about your mod. An unrecognised value renders nothing rather than dumping a raw string into the
+status line.
 
 **To draw the line yourself when Animal Tags isn't there**, guard per entity, not per mod:
 
@@ -104,8 +105,8 @@ Slots currently defined:
 |---|---|---|
 | `tamed` | `wild` / `taming` / `tame` | the word, in grey / amber / pink |
 
-Adding a slot is a constant and a lang key. Keep badges to icons and glyphs — anything with a number
-in it belongs on a line of its own.
+Adding a slot means a constant, a lang key per value, and a few lines in `Badges()`. Keep badges to a
+word — anything with a number in it belongs on a line of its own.
 
 **Trough Tamed** implements this, and is the worked example: it publishes `tamed` from state it was
 already tracking (the trough-meal counter gives `taming` for free), suppresses its own overlay line
@@ -122,8 +123,8 @@ words — `<font color="#e0b83c">protected</font>`.
 `<icon>name</icon>` does **not** work here, though it does in tutorial text. Tried and reverted, so
 nobody has to try it twice.
 
-If you ever go back to glyphs: **stay in Geometric Shapes, U+25A0–U+25FF.** `■ □ ◆ ○ ◐ ●` render;
-`⛊` (U+26CA, Miscellaneous Symbols) came out as an empty box, and so did `◆`. Mind the size too —
+If you ever go back to glyphs: **stay in Geometric Shapes, U+25A0–U+25FF.** `■ □ ○ ◐ ●` render;
+`⛊` (U+26CA, Miscellaneous Symbols) came out as an empty box, and so did `◆` despite being in range. Mind the size too —
 `▫` is literally WHITE SMALL SQUARE and looked shrunken beside `■`.
 
 The status words live in `assets/eartags/lang/en.json` under `info-*`, so rewording or recolouring
@@ -141,9 +142,9 @@ done here because the entity info panel's position and size aren't exposed, so a
 be pinned to a fixed spot on screen, which reads as bolted-on and fights other mods' HUDs. The
 badge on our own line gets the same information across without any of that.
 
-Applying and removing a tag is **silent** by default — the leather sound is the confirmation.
-Tagging a whole flock would otherwise bury the chat. `.eartagmessages` turns the chat lines on and
-off and remembers the choice in `ModConfig/eartags.json`. Refusals (both ears full, species not
+Applying and removing a tag is **silent** by default — the sound is the confirmation. Tagging a
+whole flock would otherwise bury the chat. `tagMessages` in `assets/eartags/config/settings.json`
+turns the chat lines on, or ConfigLib exposes it in-game. Refusals (both ears full, species not
 supported) are always shown: they fire once, only when something didn't work, and a silent refusal
 is indistinguishable from a broken mod.
 
@@ -172,10 +173,9 @@ _____      →   4 tags
 ##_##
 ```
 
-16 voxels of the ingot, so there's plenty left to split away. The recipe accepts the same
-21 metals vanilla's own `plate` recipe does, which is its definition of *can be beaten flat* and
-exactly what a tag is. Stainless steel and uranium tags exist as items but have no recipe, matching
-vanilla — nothing else is smithable from them either.
+16 voxels of the ingot, so there's plenty left to split away. The recipe accepts
+eighteen of the 21 metals vanilla's own `plate` recipe does, which is its definition of *can be
+beaten flat* and exactly what a tag is. The three left out are chromium, platinum and titanium.
 
 ## Supported animals
 
@@ -205,13 +205,17 @@ ear bone in this family carries a mirrored `rotationX`, which swings the local a
   **Mirrored sign.**
 - **X** — ear thickness. Only needed when an ear is thicker than the mouflon's `0.4`.
 
-Four optional per-species keys cover everything that isn't an ear on a sheep: `shape` and
-`shapeMetal` pick different attachment shapes, `terms` picks a different set of lang keys, and
-`mirrorZ: false` turns off the Z sign flip for ears where Z centres the tag rather than hanging it.
-Both shapes share one set of offsets, so tuning placement stays a single job.
+Four optional per-species keys cover everything that isn't an ear on a sheep: `shape`,
+`shapeMetal` and `shapeMetalShiny` pick different attachment shapes, and `terms` picks a different
+set of lang keys. All three shapes share one set of offsets, so tuning placement stays a single job.
+
+`shapeMetalShiny` is only used by the precious metals (gold, electrum, silver — the `ShinyMetals`
+array in `EarTagsModSystem`). **A species that sets `shapeMetal` but not `shapeMetalShiny` keeps its
+own `shapeMetal` geometry** rather than falling back to the global shiny default; without that rule
+a gold-banded chicken would wear an ear tag on its leg.
 
 Adding a new species also needs two JSON patches: one giving it the `eartaggable` behaviour, one
-declaring the thirty-three tag textures (ten leathers, twenty-three metals). They are split into
+declaring the twenty-eight tag textures (ten leathers, eighteen metals). They are split into
 `*-eartaggable.json` and `*-eartag-textures.json` under `assets/eartags/patches/` because the
 texture half is generated bulk and nobody should have to read past it.
 
@@ -239,17 +243,20 @@ tuned by eye rather than by the rule above:
 offsetZ left + offsetZ right = earWidth - 1.2
 ```
 
-Every entry in `attachpoints.json` satisfies this. `.eartags show` prints both sides so the sum can
-be read off in game; the ear widths themselves are listed in the header comment of the config.
+The exceptions are the three goats with rotated tags, covered below. Ear widths come from the ear
+bone's box in the vanilla shape file.
 
-Nudging is safe — `.eartags nudge z` moves the sides by `+d` and `−d`, which preserves the sum.
+When retuning by hand, move the two sides by `+d` and `−d` — that shifts the tag without breaking
+the sum.
 
 ### Goats
 
 All eleven breeds are in. Eight carry a mouflon-shaped ear and just take the two rules above.
 The remaining three are thin on Z rather than X, so their tag needs `rotation: [0, 90, 0]` — a
 quarter turn about the ear's long axis, which drops the plate *into* the flap instead of across
-it. That makes Z a centring offset, hence `mirrorZ: false` on those three.
+it. That makes Z a centring offset rather than a hanging one, so those three write the **same** Z on
+both ears instead of opposite signs — compare `angora`, `nubian` and `sirohi` against the mouflon's
+`±0.6` in `attachpoints.json`.
 
 - `turdag` renders with the `ibexalp` shape, so it borrows the ibexalp numbers.
 - `nubian` and `sirohi` pivot their ear bone at the **top**, so Y runs the other way — `0` is the
@@ -257,8 +264,8 @@ it. That makes Z a centring offset, hence `mirrorZ: false` on those three.
   real tag would go: up by the head rather than swinging round the jaw.
 - `goat-adult.json` declares `texturesByType` for `angora` and `mountain`. The game resolves a
   `*ByType` property by writing the matching branch over its plain sibling, which would drop the
-  `textures` block the patch adds — so `goat-eartaggable.json` also adds the ten codes into those
-  two branches individually. If the resolver turns out to merge rather than replace, those extra
+  `textures` block the patch adds — so `goat-eartag-textures.json` also adds all twenty-eight codes into
+  those two branches individually. If the resolver turns out to merge rather than replace, those extra
   ops are harmless duplicates.
 
 ### Chickens
@@ -310,15 +317,19 @@ ratio 1 (one box per plate); `beeswax-pile` is 288 elements at capacity 12 ratio
 
 ### Reflection on the ground
 
-Metal piles sit at `reflectiveMode: 2`, and gold gets its own shape at `3` via `stackingModelByType`
-— which is exactly what vanilla does for ingot piles, down to the values. There is **no shininess
-property on a metal** to read; the `block/metal` world property has melt point, density and tier and
-nothing about shine, so vanilla hard-codes gold and so do we.
+Metal piles sit at `reflectiveMode: 3`, and the precious metals get their own shape at `4` via
+`stackingModelByType`. There is **no shininess property on a metal** to read; the `block/metal`
+world property has melt point, density and tier and nothing about shine, so vanilla hard-codes gold
+and so do we.
 
-Note the drop from the `4` the tag wears on an animal. On an ear it hangs vertically and moves; on
-the ground every tag is a flat face pointed straight at the sky, and `4` turned a stack of silver
-into a mirror. Vanilla makes the same adjustment — a held gold ingot is `4`, its pile is `3`. And a
-metal *plate*, item or pile, has no reflectivity at all.
+Leather piles sit at `2`, the same tier the leather tag wears on an animal — but block rendering
+gates the effect by light level where entity rendering does not (see below), so a pile in a dim shed
+is genuinely duller than the same tag on an ear beside it. That is the render path, not the value.
+
+The three pile shapes carry the same tier as the worn tag of the same material, so a dropped stack
+matches what came off the animal. Note this is *not* what vanilla does for ingots — vanilla drops
+its piles one tier below the held item — but our tags are thin plates rather than fist-sized bars,
+and the stack never reached mirror territory in testing.
 
 The three pile shapes are generated and geometrically identical. If you change one of the 32 tags,
 change all three files — or regenerate.
@@ -335,7 +346,7 @@ needs no code. `assets/eartags/config/handbook/animaltags.json` is three lines a
 lang keys:
 
 ```json
-{ pageCode: "animaltags-guide", title: "eartags:guide-title", text: "eartags:guide-text" }
+{ "pageCode": "animaltags-guide", "title": "eartags:guide-title", "text": "eartags:guide-text" }
 ```
 
 **The prose is `guide-text` in `assets/eartags/lang/en.json`** — one long string, VTML throughout.
@@ -352,7 +363,7 @@ Each tag also has its own page. The prose is one lang key each, in the same file
 ```
 
 The pattern is `item-handbooktext-<item code>`, and it takes a `*` wildcard — which is why one key
-covers all ten colours and another all twenty-three metals. `\n\n` starts a new paragraph, and the
+covers all ten colours and another all eighteen metals. `\n\n` starts a new paragraph, and the
 text is VTML, so `<font color="#99c9f9"><i>…</i></font>` gets you the blue italic flavour styling
 vanilla uses for in-world voice.
 
@@ -363,24 +374,20 @@ The page itself (recipe, where it's used, the item grid) is generated by the gam
 its recipes. `handbook: { groupBy: ["eartag-*"] }` in the itemtype is what collapses all ten colours
 into a single entry instead of ten near-identical ones.
 
-## Live tuning commands
+## Settings
 
-- `.eartags show` — current offsets for the species you're looking at, both sides
-- `.eartags nudge x|y|z amount` — shift the tag; `z` is auto-mirrored between ears, unless the
-  species sets `mirrorZ: false`
-- `.eartags scale n` — resize
-- `.eartags save` — write values back to `attachpoints.json`, preserving comments
-- `.eartags reload` — re-read the file from disk
-- `.eartagfreeze` — pin the animal you're looking at and stop its animations while you tune
-- `.eartagmessages` — toggle the apply/remove chat lines, saved to `ModConfig/eartags.json`
+`assets/eartags/config/settings.json` holds three booleans, all re-read on world load, and ConfigLib
+exposes them in-game if it's installed:
 
-Reload and save read/write the config through `Mod.SourcePath`, so they only work while the mod is
-an unpacked folder. Zip it and you're back to hand-editing plus a world reload.
+| Key | Default | Effect |
+| --- | --- | --- |
+| `metalTagProtectsAnimals` | `true` | A metal-tagged animal takes no damage from the player |
+| `requireChiselForEarTags` | `true` | Requires a chisel in the offhand to apply an ear tag |
+| `tagMessages` | `false` | Chat line on every apply and remove |
 
-`save` rewrites only the `left:` / `right:` lines and leaves every other line — comments included —
-exactly as it found them. It writes the key padded out so the two anchors line up, so the matcher
-that finds those lines has to tolerate space before the colon; without that it would find a
-hand-written file once and then never find its own output again.
+There are no chat commands. An earlier build had a `.eartags` family for live-tuning offsets, but
+`src/EarTagsCommands.cs` was removed in `4775380`; placement is hand-edited in `attachpoints.json`
+and picked up on world reload.
 
 ## Texel density, and why the item looked odd
 
@@ -394,26 +401,69 @@ items. The plate also went 5×5 → 8×8 with a punched hole through the top, so
 rather than a small plate stood on its end, and every transform scale came down by the same 1.6× to
 compensate.
 
+### The worn shapes have the same rule, at a different density
+
+The six entity shapes had a worse version of the same bug: every face carried one fixed
+`uv [7,7,9,9]` regardless of its real proportions, so a square texel patch got stretched onto
+oblong faces. The flat face was near enough square, but the thin edges ran **3.7:1** and the leg
+band segments **7.4:1** — visibly rectangular texels where the rest of the game is 1:1.
+
+Each face's UV span is now proportional to its own dimensions at a shared **2.5 declared texels per
+unit** (5.0 actual, since a 32×32 texture is sampled through a 16-unit declared space). Every
+visible face measures 1.000:1. The density is higher than the item shape's 1:1 because the worn tag
+is roughly one unit across — at item density a face would carry less than a single texel.
+
+Two things to keep in mind when editing these shapes:
+
+- **Anchor scaling is uniform on all three axes**, so square texels stay square at every species'
+  scale — goats at 1.25×, chickens at 1.0×, elder pigs at 2.0×. Only the density changes.
+- The reflection noise is sampled from the atlas UV, so **changing a UV span changes how the shine
+  breaks up** across that face, not just how the texture sits on it.
+
 ## How the shine works
 
-`"reflectiveMode": 4` on every face of `shapes/entity/eartag-metal.json` — the same
-`EnumReflectiveMode.Sparkly` vanilla puts on a gold ingot. It's a vertex flag the shader reads, so
-it costs nothing at runtime, and it works on entities as well as blocks: vanilla's own gold waist
-chain is an entity shape that uses it.
+`reflectiveMode` on every face, set per shape file. It's a vertex flag the shader reads, so it costs
+nothing at runtime, and it works on entities as well as blocks: vanilla's own gold waist chain is an
+entity shape that uses it. Current tiers, consistent across worn, held and pile forms:
 
-Drop the number to `2` for the duller glint of a plain ingot, or `0` to switch it off. It's
-face-by-face, so a find-and-replace on the number is the whole job.
+| Material | Tier |
+| --- | --- |
+| Leather | `2` Medium |
+| Metal | `3` Strong |
+| Gold, electrum, silver | `4` Sparkly |
 
-**`4` is already the maximum, and it's what crystallised ore chunks use** — so if the tag catches
-less light than a crystal, the number isn't the problem, the geometry is. A crystal is a mass of
-small facets pointing every which way, so something is always square-on to the sun. A flat plate has
-two big parallel faces and four slivers, and only flashes when the light lines up. The entity tag is
-now three quarters of the ear's thickness rather than a third, which gives those edges something to
-work with; going further means more facets, not a bigger number.
+**The scale is not a linear sheen slider.** `EnumReflectiveMode` runs `0` None, `1` Weak, `2`
+Medium, `3` Strong, `4` Sparkly, `5` Mild — the last undocumented in the API but live in the shader.
+Verified by compiling against `VintagestoryAPI.dll`; the API XML docs are wrong here, describing
+Weak as sun-position independent when all four modes use the identical sun term, and giving Strong a
+copy-paste of Medium's summary. Read `assets/game/shaderincludes/fogandlight.fsh` instead. What
+actually differs:
 
-The metal tag is a **separate shape file** rather than a flag on the leather one because
-`ShapeElement.Faces` is a `Dictionary<,>`, which a source mod can't touch (see below). Keep the two
-geometries in step; placement is shared, since both read the same offsets from `attachpoints.json`.
+- **`1` Weak** has a *higher* amplitude than Medium (25 vs 15). It reads as subtle because its
+  world-position noise runs at ×20 against Strong's ×100, so its patches are broad and drift slowly.
+  It is also the only tier that touches face alpha.
+- **`3` Strong** multiplies base colour by `1.4` everywhere, lit or not. Every other tier uses `1.0`.
+  This is what makes dark metals like black bronze read at a distance.
+- **`4` Sparkly** keys its noise to *camera* position rather than world position, so it twinkles as
+  you move, and it carries the highest amplitude at 50. It is a different effect, not a stronger one.
+
+So a tag that catches less light than you want is often a geometry problem, not a number problem. A
+crystal is a mass of small facets pointing every which way, so something is always square-on to the
+sun. A flat plate has two big parallel faces and four slivers, and only flashes when the light lines
+up. The entity tag is now three quarters of the ear's thickness rather than a third, which gives
+those edges something to work with.
+
+One more thing that is *not* the value: **block and entity rendering gate shine differently.**
+`chunkopaque.fsh` mixes the effect out as brightness falls, so piles fade in the dark and torchlight
+brings them back. `entityanimated.fsh` and `standard.fsh` pass block light as `vec3(1)` — worn tags
+and held items shine at any light level. All of it sits behind the `SHINYEFFECT` graphics setting,
+so a player with it disabled sees none of this.
+
+Each tier is a **separate shape file** rather than a flag set in code, because `ShapeElement.Faces`
+is a `Dictionary<,>`, which a source mod can't touch (see below) — so the tier cannot be patched
+onto a loaded shape at runtime. That is three files per body part: `eartag`, `eartag-metal`,
+`eartag-shiny`, and the same trio for `legband`. **Keep all six geometries in step**; placement is
+shared, since they all read the same offsets from `attachpoints.json`.
 
 ## How the protection works
 

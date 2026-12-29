@@ -12,26 +12,32 @@
 			"rotationOrigin": [ 5.41, 0.0, 5.51 ],
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -43,26 +49,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -74,26 +86,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -105,26 +123,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -139,26 +163,32 @@
 			"rotationOrigin": [ 10.11, 0.0, 5.46 ],
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -170,26 +200,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -201,26 +237,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -232,26 +274,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -266,26 +314,32 @@
 			"rotationOrigin": [ 5.54, 0.0, 10.14 ],
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -297,26 +351,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -328,26 +388,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -359,26 +425,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -393,26 +465,32 @@
 			"rotationOrigin": [ 9.75, 0.0, 10.22 ],
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -424,26 +502,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -455,26 +539,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -486,26 +576,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -521,26 +617,32 @@
 			"rotationY": 90,
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -552,26 +654,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -583,26 +691,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -614,26 +728,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -649,26 +769,32 @@
 			"rotationY": 90,
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -680,26 +806,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -711,26 +843,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -742,26 +880,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -777,26 +921,32 @@
 			"rotationY": 90,
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -808,26 +958,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -839,26 +995,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -870,26 +1032,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -905,26 +1073,32 @@
 			"rotationY": 90,
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -936,26 +1110,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -967,26 +1147,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -998,26 +1184,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -1032,26 +1224,32 @@
 			"rotationOrigin": [ 5.61, 1.0, 5.7 ],
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -1063,26 +1261,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -1094,26 +1298,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -1125,26 +1335,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -1159,26 +1375,32 @@
 			"rotationOrigin": [ 10.3, 1.0, 5.66 ],
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -1190,26 +1412,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -1221,26 +1449,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -1252,26 +1486,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -1286,26 +1526,32 @@
 			"rotationOrigin": [ 5.73, 1.0, 10.33 ],
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -1317,26 +1563,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -1348,26 +1600,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -1379,26 +1637,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -1413,26 +1677,32 @@
 			"rotationOrigin": [ 9.95, 1.0, 10.42 ],
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -1444,26 +1714,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -1475,26 +1751,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -1506,26 +1788,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -1541,26 +1829,32 @@
 			"rotationY": 90,
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -1572,26 +1866,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -1603,26 +1903,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -1634,26 +1940,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -1669,26 +1981,32 @@
 			"rotationY": 90,
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -1700,26 +2018,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -1731,26 +2055,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -1762,26 +2092,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -1797,26 +2133,32 @@
 			"rotationY": 90,
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -1828,26 +2170,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -1859,26 +2207,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -1890,26 +2244,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -1925,26 +2285,32 @@
 			"rotationY": 90,
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -1956,26 +2322,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -1987,26 +2359,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -2018,26 +2396,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -2052,26 +2436,32 @@
 			"rotationOrigin": [ 5.71, 2.0, 5.76 ],
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -2083,26 +2473,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -2114,26 +2510,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -2145,26 +2547,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -2179,26 +2587,32 @@
 			"rotationOrigin": [ 10.4, 2.0, 5.72 ],
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -2210,26 +2624,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -2241,26 +2661,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -2272,26 +2698,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -2306,26 +2738,32 @@
 			"rotationOrigin": [ 5.84, 2.0, 10.39 ],
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -2337,26 +2775,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -2368,26 +2812,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -2399,26 +2849,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -2433,26 +2889,32 @@
 			"rotationOrigin": [ 10.05, 2.0, 10.48 ],
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -2464,26 +2926,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -2495,26 +2963,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -2526,26 +3000,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -2561,26 +3041,32 @@
 			"rotationY": 90,
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -2592,26 +3078,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -2623,26 +3115,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -2654,26 +3152,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -2689,26 +3193,32 @@
 			"rotationY": 90,
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -2720,26 +3230,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -2751,26 +3267,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -2782,26 +3304,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -2817,26 +3345,32 @@
 			"rotationY": 90,
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -2848,26 +3382,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -2879,26 +3419,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -2910,26 +3456,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -2945,26 +3497,32 @@
 			"rotationY": 90,
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -2976,26 +3534,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -3007,26 +3571,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -3038,26 +3608,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -3072,26 +3648,32 @@
 			"rotationOrigin": [ 5.88, 3.0, 5.31 ],
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -3103,26 +3685,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -3134,26 +3722,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -3165,26 +3759,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -3199,26 +3799,32 @@
 			"rotationOrigin": [ 10.58, 3.0, 5.27 ],
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -3230,26 +3836,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -3261,26 +3873,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -3292,26 +3910,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -3326,26 +3950,32 @@
 			"rotationOrigin": [ 6.01, 3.0, 9.94 ],
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -3357,26 +3987,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -3388,26 +4024,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -3419,26 +4061,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -3453,26 +4101,32 @@
 			"rotationOrigin": [ 10.22, 3.0, 10.03 ],
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -3484,26 +4138,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -3515,26 +4175,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -3546,26 +4212,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -3581,26 +4253,32 @@
 			"rotationY": 90,
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -3612,26 +4290,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -3643,26 +4327,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -3674,26 +4364,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -3709,26 +4405,32 @@
 			"rotationY": 90,
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -3740,26 +4442,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -3771,26 +4479,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -3802,26 +4516,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -3837,26 +4557,32 @@
 			"rotationY": 90,
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -3868,26 +4594,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -3899,26 +4631,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -3930,26 +4668,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -3965,26 +4709,32 @@
 			"rotationY": 90,
 			"faces": {
 				"north": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"east": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"south": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 4.5 ]
 				},
 				"west": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 6, 4.5 ]
 				},
 				"up": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				},
 				"down": {
+					"reflectiveMode": 2,
 					"texture": "#tag",
 					"uv": [ 4, 4, 7.5, 6 ]
 				}
@@ -3996,26 +4746,32 @@
 					"to": [ 3.5, 0.5, -1 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 4.5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 7.5, 4.5 ]
 						}
@@ -4027,26 +4783,32 @@
 					"to": [ 1.25, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}
@@ -4058,26 +4820,32 @@
 					"to": [ 3.5, 0.5, 0 ],
 					"faces": {
 						"north": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"east": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"south": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 4.5 ]
 						},
 						"west": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5, 4.5 ]
 						},
 						"up": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						},
 						"down": {
+							"reflectiveMode": 2,
 							"texture": "#tag",
 							"uv": [ 4, 4, 5.25, 5 ]
 						}

@@ -8,6 +8,7 @@ using Vintagestory.API.Server;
 
 namespace EarTags
 {
+    /// <summary>A leather or metal tag. The item code is "kind-material", e.g. eartag-red or eartagmetal-gold.</summary>
     public class ItemEarTag : Item
     {
         public string Material { get { return LastCodePart(); } }
@@ -57,7 +58,7 @@ namespace EarTags
             slot.TakeOut(1);
             slot.MarkDirty();
 
-            byEntity.World.PlaySoundAt(new AssetLocation("game:sounds/block/leather"), target, null, true, 16);
+            byEntity.World.PlaySoundAt(EarTagsModSystem.TagSound(Kind), target, null, true, 16);
 
             if (api.ModLoader.GetModSystem<EarTagsModSystem>()?.TagMessages == true)
             {
@@ -74,6 +75,7 @@ namespace EarTags
             EarTagsModSystem sys = byEntity.Api.ModLoader.GetModSystem<EarTagsModSystem>();
 
             if (sys == null || !sys.RequireChisel) return true;
+            // Anything not worded as an ear tag is a leg band, which clips shut without a hole.
             if (beh.Terms != EarTagsModSystem.DefaultTerms) return true;
 
             ItemStack offhand = byEntity.LeftHandItemSlot?.Itemstack;
